@@ -36,7 +36,7 @@
 Na systemie bazującym na Arch Linux uruchom:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/Linux-Veloce/
 cd kernel
 ./build-veloce.sh
 ```
